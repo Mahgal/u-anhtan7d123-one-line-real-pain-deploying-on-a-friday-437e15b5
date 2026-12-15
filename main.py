@@ -21,7 +21,8 @@ How the line is built:
   places" replaced "the weekend", because the weekend
   is where everyone is and interesting is where the
   one person who can fix it always is.
-* Gate is 140 characters. The line fits, untrimmed.
+* Gate is 140 characters; 125 is one post, no thread,
+  which is how Friday pain should be announced.
 """
 import hashlib
 import json
